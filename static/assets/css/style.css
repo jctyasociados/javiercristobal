@@ -49,7 +49,7 @@ section {
   letter-spacing: 1px;
   font-weight: 700;
   margin: 0;
-  color: #4154f1;
+  color: #FFD700;
   text-transform: uppercase;
 }
 
@@ -116,7 +116,7 @@ section {
 .breadcrumbs ol li + li::before {
   display: inline-block;
   padding-right: 10px;
-  color: #8894f6;
+  color: #FFD700;
   content: "/";
 }
 
@@ -225,7 +225,7 @@ section {
   font-family: "Nunito", sans-serif;
   font-size: 16px;
   font-weight: 700;
-  color: #013289;
+  color: #FFD700;
   white-space: nowrap;
   transition: 0.3s;
 }
@@ -241,7 +241,7 @@ section {
 }
 
 .navbar .getstarted {
-  background: #4154f1;
+  background: #FFD700;
   padding: 8px 20px;
   margin-left: 30px;
   border-radius: 4px;
@@ -250,7 +250,7 @@ section {
 
 .navbar .getstarted:hover {
   color: #fff;
-  background: #5969f3;
+  background: #FFD700;
 }
 
 .navbar .dropdown ul {

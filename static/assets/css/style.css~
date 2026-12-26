@@ -18,7 +18,7 @@ body {
 }
 
 a {
-  color: #4154f1;
+  color: #FFD700;
   text-decoration: none;
 }
 
@@ -116,7 +116,7 @@ section {
 .breadcrumbs ol li + li::before {
   display: inline-block;
   padding-right: 10px;
-  color: #8894f6;
+  color: #FFD700;
   content: "/";
 }
 
