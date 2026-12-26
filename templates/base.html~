@@ -119,25 +119,19 @@
      
 
       <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link scrollto" href="/">Home</a></li>
-          <li class="dropdown" id="usernav"><a href="#"><span>About Me</span> <i class="bi bi-chevron-down"></i></a>
-            <ul>
-              
-                         
-              
-                  <li><a href="/certificates">Certificates</a></li>
-                  <li><a href="/briefing">Briefing</a></li>
-                  
-                
-                         
-            </ul>
-          </li>
-          <li><a class="nav-link" href="/contact">Contact</a></li>
-          
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
+  <ul>
+    <li><a class="nav-link scrollto {% if request.path == '/' %}active{% endif %}" href="/">Home</a></li>
+    <li class="dropdown" id="usernav">
+      <a href="#" class="{% if request.path in ['/certificates', '/briefing'] %}active{% endif %}"><span>About Me</span> <i class="bi bi-chevron-down"></i></a>
+      <ul>
+        <li><a class="{% if request.path == '/certificates' %}active{% endif %}" href="/certificates">Certificates</a></li>
+        <li><a class="{% if request.path == '/briefing' %}active{% endif %}" href="/briefing">Briefing</a></li>
+      </ul>
+    </li>
+    <li><a class="nav-link {% if request.path == '/contact' %}active{% endif %}" href="/contact">Contact</a></li>
+  </ul>
+  <i class="bi bi-list mobile-nav-toggle"></i>
+     </nav><!-- .navbar -->
 
     </div>
   </header><!-- End Header -->

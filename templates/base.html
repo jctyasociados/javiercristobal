@@ -80,24 +80,19 @@
     background-color: #000 !important;
   }
 
-  /* Yellow text for brand, links, and mobile toggle */
+  /* White text for brand, links, and mobile toggle */
   #header .navbar-brand,
   #header .nav-link,
   #header #navbar > ul > li > a,
   #header .mobile-nav-toggle {
+    color: #FFFFFF !important;
+  }
+
+  /* Hover and active link: bold yellow */
+  #header #navbar a:hover,
+  #header #navbar a.active {
     color: #FFD700 !important;
-  }
-
-  /* Hover state */
-  #header #navbar > ul > li > a:hover {
-    color: #00008B !important;
-    text-decoration: underline;
-  }
-
-  /* Active link: dark blue and underlined */
-  #header #navbar > ul > li > a.active {
-    color: #00008B !important;
-    text-decoration: underline;
+    font-weight: bold;
   }
 </style>
 
