@@ -23,7 +23,7 @@ a {
 }
 
 a:hover {
-  color: #717ff5;
+  color: #FFD700;
   text-decoration: none;
 }
 
@@ -285,7 +285,7 @@ section {
 }
 
 .navbar .dropdown ul a:hover, .navbar .dropdown ul .active:hover, .navbar .dropdown ul li:hover > a {
-  color: #4154f1;
+  color: #FFD700;
 }
 
 .navbar .dropdown:hover > ul {
