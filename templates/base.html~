@@ -88,13 +88,19 @@
     color: #FFD700 !important;
   }
 
-  /* Dark blue on hover and active states */
-  #header #navbar > ul > li > a:hover,
+  /* Hover state */
+  #header #navbar > ul > li > a:hover {
+    color: #00008B !important;
+    text-decoration: underline;
+  }
+
+  /* Active link: dark blue and underlined */
   #header #navbar > ul > li > a.active {
     color: #00008B !important;
     text-decoration: underline;
   }
 </style>
+
 
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 </head>
@@ -114,7 +120,7 @@
 
       <nav id="navbar" class="navbar">
         <ul>
-          <li><a class="nav-link scrollto active" href="/">Home</a></li>
+          <li><a class="nav-link scrollto" href="/">Home</a></li>
           <li class="dropdown" id="usernav"><a href="#"><span>About Me</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
               
