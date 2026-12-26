@@ -75,31 +75,45 @@
 </style>
 
 <style>
-  /* Black menu bar */
+  /* Black header bar */
   #header {
     background-color: #000 !important;
   }
 
-  /* White text for all menu links, dropdown items, and mobile toggle */
-  #header #navbar a,
+  /* Desktop: white links, bold yellow on hover and active */
   #header .navbar-brand,
-  #header .mobile-nav-toggle {
+  #header .mobile-nav-toggle,
+  #header #navbar a {
     color: #FFFFFF !important;
   }
 
-  /* Hover and active link: bold yellow */
   #header #navbar a:hover,
   #header #navbar a.active {
     color: #FFD700 !important;
     font-weight: bold;
   }
 
-  /* Mobile menu: black background so every link is visible */
+  /* Mobile: white menu panel with black links */
   @media (max-width: 1199px) {
     #header #navbar,
     #header #navbar ul,
     #header #navbar ul ul {
-      background-color: #000 !important;
+      background-color: #FFFFFF !important;
+    }
+
+    #header #navbar a {
+      color: #000000 !important;
+    }
+
+    #header #navbar a:hover,
+    #header #navbar a.active {
+      color: #00008B !important;
+      font-weight: bold;
+    }
+
+    /* Keep the close icon visible on the black header */
+    #header .mobile-nav-toggle {
+      color: #FFFFFF !important;
     }
   }
 </style>
