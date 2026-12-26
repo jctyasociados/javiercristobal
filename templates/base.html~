@@ -80,24 +80,19 @@
     background-color: #000 !important;
   }
 
-  /* Yellow text for brand, links, and mobile toggle */
+  /* White text for brand, links, and mobile toggle */
   #header .navbar-brand,
   #header .nav-link,
   #header #navbar > ul > li > a,
   #header .mobile-nav-toggle {
+    color: #FFFFFF !important;
+  }
+
+  /* Hover and active link: bold yellow */
+  #header #navbar a:hover,
+  #header #navbar a.active {
     color: #FFD700 !important;
-  }
-
-  /* Hover state */
-  #header #navbar > ul > li > a:hover {
-    color: #00008B !important;
-    text-decoration: underline;
-  }
-
-  /* Active link: dark blue and underlined */
-  #header #navbar > ul > li > a.active {
-    color: #00008B !important;
-    text-decoration: underline;
+    font-weight: bold;
   }
 </style>
 
@@ -120,18 +115,18 @@
 
       <nav id="navbar" class="navbar">
   <ul>
-    <li><a class="nav-link scrollto {% if request.path == '/' %}active{% endif %}" href="/">Home</a></li>
+    <li><a class="nav-link" href="/">Home</a></li>
     <li class="dropdown" id="usernav">
-      <a href="#" class="{% if request.path in ['/certificates', '/briefing'] %}active{% endif %}"><span>About Me</span> <i class="bi bi-chevron-down"></i></a>
+      <a href="#"><span>About Me</span> <i class="bi bi-chevron-down"></i></a>
       <ul>
-        <li><a class="{% if request.path == '/certificates' %}active{% endif %}" href="/certificates">Certificates</a></li>
-        <li><a class="{% if request.path == '/briefing' %}active{% endif %}" href="/briefing">Briefing</a></li>
+        <li><a href="/certificates">Certificates</a></li>
+        <li><a href="/briefing">Briefing</a></li>
       </ul>
     </li>
-    <li><a class="nav-link {% if request.path == '/contact' %}active{% endif %}" href="/contact">Contact</a></li>
+    <li><a class="nav-link" href="/contact">Contact</a></li>
   </ul>
   <i class="bi bi-list mobile-nav-toggle"></i>
-     </nav><!-- .navbar -->
+</nav><!-- .navbar -->
 
     </div>
   </header><!-- End Header -->
@@ -213,7 +208,20 @@ $(window).on('resize', function(){
 
 
 </script>
-    
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var path = window.location.pathname;
+    document.querySelectorAll('#navbar a[href]').forEach(function (a) {
+      if (a.getAttribute('href') === path) {
+        a.classList.add('active');
+        var parent = a.closest('.dropdown');
+        if (parent) {
+          parent.querySelector(':scope > a').classList.add('active');
+        }
+      }
+    });
+  });
+</script>   
      
     
     <!-- Vendor JS Files -->
