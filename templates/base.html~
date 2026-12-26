@@ -92,18 +92,18 @@
     font-weight: bold;
   }
 
-  /* Desktop: white dropdown panel with black links */
+  /* Desktop dropdown: black panel, white links, light blue on hover and active */
   #header #navbar .dropdown ul {
-    background-color: #FFFFFF !important;
+    background-color: #000 !important;
   }
 
   #header #navbar .dropdown ul a {
-    color: #000000 !important;
+    color: #FFFFFF !important;
   }
 
   #header #navbar .dropdown ul a:hover,
   #header #navbar .dropdown ul a.active {
-    color: #00008B !important;
+    color: #87CEFA !important;
     font-weight: bold;
   }
 

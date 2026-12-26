@@ -115,22 +115,24 @@
     border-radius: 4px;
   }
 
-  /* Mobile: open menu panel is white with black links */
   @media (max-width: 1199px) {
-    #header #navbar.navbar-mobile {
-      background-color: #FFFFFF !important;
-    }
-
-    #header #navbar.navbar-mobile a {
-      color: #000000 !important;
-    }
-
-    #header #navbar.navbar-mobile a:hover,
-    #header #navbar.navbar-mobile a.active {
-      color: #00008B !important;
-      font-weight: bold;
-    }
+  #header #navbar.navbar-mobile {
+    background-color: #FFFFFF !important;
   }
+
+  #header #navbar.navbar-mobile a {
+    color: #000000 !important;
+  }
+
+  /* Mobile hover and active: bold yellow on a black background */
+  #header #navbar.navbar-mobile a:hover,
+  #header #navbar.navbar-mobile a.active {
+    color: #FFD700 !important;
+    background-color: #000000 !important;
+    font-weight: bold;
+    border-radius: 6px;
+  }
+}
 </style>
 
 
