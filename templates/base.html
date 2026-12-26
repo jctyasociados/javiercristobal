@@ -74,6 +74,28 @@
     }
 </style>
 
+<style>
+  /* Yellow menu bar */
+  #header {
+    background-color: #FFD700 !important;
+  }
+
+  /* Dark text for brand, links, and mobile toggle */
+  #header .navbar-brand,
+  #header .nav-link,
+  #header #navbar > ul > li > a,
+  #header .mobile-nav-toggle {
+    color: #212529 !important;
+  }
+
+  /* Hover and active states */
+  #header #navbar > ul > li > a:hover,
+  #header #navbar > ul > li > a.active {
+    color: #000 !important;
+    text-decoration: underline;
+  }
+</style>
+
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 </head>
 <body>
@@ -82,7 +104,7 @@
     
 <!-- Navigation -->
 
-<header id="header" class="header fixed-top bg-dark">
+<header id="header" class="header fixed-top">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
 
      
