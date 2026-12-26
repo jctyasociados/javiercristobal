@@ -74,22 +74,37 @@
     }
 </style>
 
-<style>
+<<style>
   /* Black header bar */
   #header {
     background-color: #000 !important;
   }
 
-  /* Desktop: white links, bold yellow on hover and active */
+  /* Desktop: white top-level links, bold yellow on hover and active */
   #header .navbar-brand,
   #header .mobile-nav-toggle,
-  #header #navbar a {
+  #header #navbar > ul > li > a {
     color: #FFFFFF !important;
   }
 
-  #header #navbar a:hover,
-  #header #navbar a.active {
+  #header #navbar > ul > li > a:hover,
+  #header #navbar > ul > li > a.active {
     color: #FFD700 !important;
+    font-weight: bold;
+  }
+
+  /* Desktop: white dropdown panel with black links */
+  #header #navbar .dropdown ul {
+    background-color: #FFFFFF !important;
+  }
+
+  #header #navbar .dropdown ul a {
+    color: #000000 !important;
+  }
+
+  #header #navbar .dropdown ul a:hover,
+  #header #navbar .dropdown ul a.active {
+    color: #00008B !important;
     font-weight: bold;
   }
 
@@ -111,7 +126,6 @@
       font-weight: bold;
     }
 
-    /* Keep the close icon visible on the black header */
     #header .mobile-nav-toggle {
       color: #FFFFFF !important;
     }
