@@ -75,23 +75,23 @@
 </style>
 
 <style>
-  /* Yellow menu bar */
+  /* Black menu bar */
   #header {
-    background-color: #FFD700 !important;
+    background-color: #000 !important;
   }
 
-  /* Dark text for brand, links, and mobile toggle */
+  /* Yellow text for brand, links, and mobile toggle */
   #header .navbar-brand,
   #header .nav-link,
   #header #navbar > ul > li > a,
   #header .mobile-nav-toggle {
-    color: #212529 !important;
+    color: #FFD700 !important;
   }
 
-  /* Hover and active states */
+  /* Dark blue on hover and active states */
   #header #navbar > ul > li > a:hover,
   #header #navbar > ul > li > a.active {
-    color: #000 !important;
+    color: #00008B !important;
     text-decoration: underline;
   }
 </style>
