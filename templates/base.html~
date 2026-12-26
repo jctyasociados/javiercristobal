@@ -74,7 +74,7 @@
     }
 </style>
 
-<<style>
+<style>
   /* Black header bar */
   #header {
     background-color: #000 !important;
@@ -82,7 +82,6 @@
 
   /* Desktop: white top-level links, bold yellow on hover and active */
   #header .navbar-brand,
-  #header .mobile-nav-toggle,
   #header #navbar > ul > li > a {
     color: #FFFFFF !important;
   }
@@ -108,26 +107,28 @@
     font-weight: bold;
   }
 
-  /* Mobile: white menu panel with black links */
+  /* Mobile toggle icon: black square so it never shows a white box */
+  #header .mobile-nav-toggle {
+    background-color: #000 !important;
+    color: #FFFFFF !important;
+    padding: 4px;
+    border-radius: 4px;
+  }
+
+  /* Mobile: open menu panel is white with black links */
   @media (max-width: 1199px) {
-    #header #navbar,
-    #header #navbar ul,
-    #header #navbar ul ul {
+    #header #navbar.navbar-mobile {
       background-color: #FFFFFF !important;
     }
 
-    #header #navbar a {
+    #header #navbar.navbar-mobile a {
       color: #000000 !important;
     }
 
-    #header #navbar a:hover,
-    #header #navbar a.active {
+    #header #navbar.navbar-mobile a:hover,
+    #header #navbar.navbar-mobile a.active {
       color: #00008B !important;
       font-weight: bold;
-    }
-
-    #header .mobile-nav-toggle {
-      color: #FFFFFF !important;
     }
   }
 </style>
