@@ -80,10 +80,9 @@
     background-color: #000 !important;
   }
 
-  /* White text for brand, links, and mobile toggle */
+  /* White text for all menu links, dropdown items, and mobile toggle */
+  #header #navbar a,
   #header .navbar-brand,
-  #header .nav-link,
-  #header #navbar > ul > li > a,
   #header .mobile-nav-toggle {
     color: #FFFFFF !important;
   }
@@ -94,6 +93,16 @@
     color: #FFD700 !important;
     font-weight: bold;
   }
+
+  /* Mobile menu: black background so every link is visible */
+  @media (max-width: 1199px) {
+    #header #navbar,
+    #header #navbar ul,
+    #header #navbar ul ul {
+      background-color: #000 !important;
+    }
+  }
+</style>
 </style>
 
 
